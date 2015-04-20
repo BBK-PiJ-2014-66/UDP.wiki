@@ -5,4 +5,6 @@
 * Look at https://bitbucket.org/keithmannock/pij14-15/ `network` project
 * Then work through the **The Java™ Tutorial: [All About Sockets](http://docs.oracle.com/javase/tutorial/networking/sockets/index.html)** as this seems very relevant
   * Initial simple TCP echo server [EchoServer.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/EchoServer.java) and client [EchoClient.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/EchoClient.java) work fine.
+  * This is extended to a "knock-knock" server that supports multiple clients using separate threads [KKMultiServer](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/KKMultiServer.java) and [KKMultiServerThread](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/KKMultiServerThread.java)
 
+* audio stuff http://www.codejava.net/coding/how-to-play-back-audio-in-java-with-examples looks useful
