@@ -9,4 +9,7 @@
   * This is extended to a "knock-knock" server that supports multiple clients using separate threads [KKMultiServer](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/KKMultiServer.java) and [KKMultiServerThread](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/KKMultiServerThread.java). 
   * This looks very close to the signalling part of the problem set. So adapt and use for the first stage of the [[Implementation|Implementation]]
 
-* audio stuff http://www.codejava.net/coding/how-to-play-back-audio-in-java-with-examples looks useful
+### Audio
+* Now need to start working on the audio side
+* http://www.codejava.net/coding/how-to-play-back-audio-in-java-with-examples looks useful
+* Some small audio files to play would be useful https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp has the a `.wav` file for each letter of the alphabet.
