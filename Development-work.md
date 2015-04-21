@@ -11,5 +11,8 @@
 
 ### Audio
 * Now need to start working on the audio side
-* http://www.codejava.net/coding/how-to-play-back-audio-in-java-with-examples looks useful
 * Some small audio files to play would be useful https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp has the a `.wav` file for each letter of the alphabet.
+* http://www.codejava.net/coding/how-to-play-back-audio-in-java-with-examples looks useful
+  * had to convert audio files to aiff to get them to play back
+  * [AudioPlayerExample1.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioPlayerExample1.java) uses clip works but only plays one sound
+  * 2nd example looks more useful for our purposes
