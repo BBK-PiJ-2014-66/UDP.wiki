@@ -16,5 +16,10 @@
   * had to convert audio files to aiff to get them to play back
   * [AudioPlayerExample1.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioPlayerExample1.java) uses clip works but only plays one sound
   * 2nd example looks more useful for our purposes, alter it so it plays A, B, C ten times [AudioPlayerExample2.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioPlayerExample2.java) _works fine_
+* We are required to stream audio by UDP. Before trying to do this from the first client it seems to make sense to write a server that plays an audio file to a single client.
+  * start using Keith's UDP example client server that does echo https://bitbucket.org/keithmannock/pij14-15/src/657d73cc0adf/network/src/udp/?at=master
+
+
+
 
 * note useful link? https://github.com/rascov/MediaStreamer
