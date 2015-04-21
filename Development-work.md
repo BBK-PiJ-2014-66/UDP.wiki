@@ -16,3 +16,5 @@
   * had to convert audio files to aiff to get them to play back
   * [AudioPlayerExample1.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioPlayerExample1.java) uses clip works but only plays one sound
   * 2nd example looks more useful for our purposes
+
+* note useful link? https://github.com/rascov/MediaStreamer
