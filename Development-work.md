@@ -20,7 +20,7 @@
   * 2nd example looks more useful for our purposes, alter it so it plays A, B, C ten times [AudioPlayerExample2.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioPlayerExample2.java) _works fine can play back looping audio_
 
 ### UDP (for streaming data)
-* We are required to stream audio by UDP lets first try out UDP
+* We are required to stream audio by UDP, so lets first try out UDP
 * start using Keith's UDP example client server that does echo https://bitbucket.org/keithmannock/pij14-15/src/657d73cc0adf/network/src/udp/?at=master
 
 ### transmitting audio by UDP?
