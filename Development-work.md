@@ -22,6 +22,7 @@
 ### UDP (for streaming data)
 * We are required to stream audio by UDP, so lets first try out UDP
 * start using Keith's UDP example client server that does echo https://bitbucket.org/keithmannock/pij14-15/src/657d73cc0adf/network/src/udp/?at=master
+  * add some more logging information. Conclusion the UDP server allows multiple clients to connect. The return port keeps track of which client is which [details in commit message](https://github.com/BBK-PiJ-2014-66/UDP/commit/4b4bc2a8701610f1358598acf4613f19caeee954)
 
 ### transmitting audio by UDP?
 * Before working on the problem set it seems to make sense to write a server that plays an audio file to a single client???
