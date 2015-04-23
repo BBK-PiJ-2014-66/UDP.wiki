@@ -18,6 +18,7 @@
   * had to convert audio files to aiff to get them to play back
   * [AudioPlayerExample1.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioPlayerExample1.java) uses clip works but only plays one sound
   * 2nd example looks more useful for our purposes, alter it so it plays A, B, C ten times [AudioPlayerExample2.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioPlayerExample2.java) _works fine can play back looping audio_
+* We want to be able read a file's contents into memory and play it back after it is transferred to another machine. So working from  `AudioPlayerExample2` and produce [AudioHandling.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioHandling.java).
 
 ### UDP (for streaming data)
 * We are required to stream audio by UDP, so lets first try out UDP
