@@ -40,7 +40,7 @@
   ** Extended to play A, B, C sounds/
 These work fine, see [commit message](https://github.com/BBK-PiJ-2014-66/UDP/commit/112cec3f41c1583b0fc8121eff38e8d98d39a1fc) for details.
 * Hack the test programs to transmit and play the nine 1 second Bach clips. [TestAudioServerBach](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/TestAudioServerBach.java) and [TestAudioClientBach](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/TestAudioClientBach.java)
- ** problem fails
+  * problem fails on first attempt [details](https://github.com/BBK-PiJ-2014-66/UDP/commit/0e8def644925351217997e2ddb64d951df6c2dde). The 1 second clips at 44k sampling are 173k long. We are transmitting as a single UDP datagram and its [limit is 64k](http://stackoverflow.com/questions/3396813/message-too-long-for-udp-socket-after-setting-sendbuffersize). Solution resample the Bach clips at 12k. Results in file size of 47k. This works fine. Audio quality is OK with the 1 second clicks.
 
 
 * note useful link? https://github.com/rascov/MediaStreamer
