@@ -36,9 +36,11 @@
 ### transmitting audio by UDP
 * Before working on the actual problem set it seems to make sense to write a server that plays an audio file to a single client. Wrote 
 [TestAudioServer](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/TestAudioServer.java) and 
-[TestAudioClient](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/TestAudioClient.java). 
+[TestAudioClient](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/TestAudioClient.java).  
+  ** Extended to play A, B, C sounds/
 These work fine, see [commit message](https://github.com/BBK-PiJ-2014-66/UDP/commit/112cec3f41c1583b0fc8121eff38e8d98d39a1fc) for details.
-
+* Hack the test programs to transmit and play the nine 1 second Bach clips. [TestAudioServerBach](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/TestAudioServerBach.java) and [TestAudioClientBach](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/TestAudioClientBach.java)
+ ** problem fails
 
 
 * note useful link? https://github.com/rascov/MediaStreamer
