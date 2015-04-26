@@ -21,6 +21,13 @@
 * We want to be able read a file's contents into memory and play it back after it is transferred to another machine. So working from  `AudioPlayerExample2` and produce [AudioHandling.java](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioHandling.java).
 * To make things easier to handle create an object to handle audio records [AudioRecord](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioRecord.java) (in audio relay). Simple test of the playback from a file [AudioRecordTest](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioRecordTest.java) works fine, playing sound through speakers (difficult to unit test this).
 
+### test audio data.
+* originally used A, B and C sounds downloaded from [https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp]([https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp) but hearing a metallic voice saying A, B, C, A, B, C, A, B, C ... was rather annoying. And in case the audio is low quality and any gaps no obvious.
+* So decided to use a short musical "clip". To avoid copyright issues use the first 9 seconds from http://en.wikipedia.org/wiki/File:JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg the used sox to create 9 separate .wav files one for each of the first 9 seconds. 
+  * Test playback of the 9 separate files one after the another using  [AudioRecordTest](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioRecordTest.java)
+ * result is fine slight click every second a bit like a small scratch on a vinyl record.
+
+
 ### UDP (for streaming data)
 * We are required to stream audio by UDP, so lets first try out UDP
 * start using Keith's UDP example client server that does echo https://bitbucket.org/keithmannock/pij14-15/src/657d73cc0adf/network/src/udp/?at=master
