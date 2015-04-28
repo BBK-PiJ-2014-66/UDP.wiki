@@ -25,3 +25,5 @@ to handle audio "record"'s, that is short <1 sec chunks of audio in a file.
 * Instead send and recieve each field that makes up the format, see [AudioFormat API](http://docs.oracle.com/javase/7/docs/api/javax/sound/sampled/AudioFormat.html) _done_ see [commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/848a497d65348de737ac64ff4af86cced20f3d14).
 * Once the format has been transferred set up a UDP connection. N.B. decided to use a separate server UDP port for each `ServerClientHandling` thread and `Client`. Each client has an `int id` so use port 7800 for `Client 0` the sender, use port 7801 for `Client 1`.
 * The UDP transfer of the audio byte array was straightforward adapting approach already tested in  [[Development-work: transmitting audio by udp|Development-work#transmitting-audio-by-udp]]. Temporarily for testing purposes have Server play the audio back. Test works getting the 9 second loop of Bach playing back over the speaker, see [commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/58f238cb76f4d174bf1689e4771583bfb6c0023f)
+
+## 4th Stage Server should store received audio 
