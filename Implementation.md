@@ -21,3 +21,4 @@ to handle audio "record"'s, that is short <1 sec chunks of audio in a file.
 * There are two parts to the audio record:
   * A byte array that can be transferred by UDP as demonstrated in [[Development-work: transmitting audio by udp|Development-work#transmitting-audio-by-udp]]
   * An `AudioFormat` that is required remains constant for all sounds to be played. This needs to reliably be transmitted at the start of the process.
+* First idea for sending the `AudioFormat` was to use Java Serialization and Base64 encoding, as used in [coursework 4](https://github.com/BBK-PiJ-2014-66/cw4). 
