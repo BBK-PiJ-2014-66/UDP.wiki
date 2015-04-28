@@ -32,5 +32,6 @@ Server now stores the received audio in [AudioStore](https://github.com/BBK-PiJ-
 
 ### 5th Stage Server sends audio to Receiver Client(s)
 
-* Adapt the already written procedures. Deal with in the methods `receiver()` in ...
-* First stage is to send the `AudioFormat` to the 
+* Adapt the already written procedures. 
+* Deal with it in the methods `receiver()` in [ServerClientHandling](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/ServerClientHandling.java#L159) and [Client](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/Client.java#L185)
+* First stage is to send the `AudioFormat` to the Client. Separate out the already written code for sending and receiving into [AudioUtils#sendAudioFormatDownTCP](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioUtils.java#L120) and [AudioUtils#receiveAudioFormatFromTCP](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioUtils.java#L142)
