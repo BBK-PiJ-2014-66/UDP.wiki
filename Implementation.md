@@ -18,4 +18,6 @@ to handle audio "record"'s, that is short <1 sec chunks of audio in a file.
 * Adapt [Client sender method](https://github.com/BBK-PiJ-2014-66/UDP/blob/c6e5521c397b40f10a2b12e440c74a098d2493f1/src/uk/fictitiousurl/audiorelay/Client.java#L105) _(code at this point)_ to load the Bach audio.
 
 ### 3rd stage: send audio from Client to Server.
- * There are two parts to the audio. An `AudioFormat` that remains constant 
+* There are two parts to the audio record:
+  * A byte array that can be transferred by UDP as demonstrated in [[Development-work: transmitting audio by udp|Development-work#transmitting-audio-by-udp]]
+  * An `AudioFormat` that is required remains constant for all sounds to be played. This needs to reliably be transmitted at the start of the process.
