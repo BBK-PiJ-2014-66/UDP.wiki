@@ -24,6 +24,7 @@
 ### test audio data.
 * originally used A, B and C sounds downloaded from [https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp]([https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp) but hearing a metallic voice saying A, B, C, A, B, C, A, B, C ... was rather annoying. And in case the audio is low quality and any gaps no obvious.
 * So decided to use a short musical "clip". To avoid copyright issues use the first 9 seconds from http://en.wikipedia.org/wiki/File:JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg the used sox to create 9 separate .wav files one for each of the first 9 seconds. 
+  * Data committed in [audioFiles](https://github.com/BBK-PiJ-2014-66/UDP/tree/master/audioFiles) directory
   * Test playback of the 9 separate files one after the another using  [AudioRecordTest](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/development/AudioRecordTest.java)
  * result is fine slight click every second a bit like a small scratch on a vinyl record.
 
