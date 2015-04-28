@@ -21,4 +21,5 @@ to handle audio "record"'s, that is short <1 sec chunks of audio in a file.
 * There are two parts to the audio record:
   * A byte array that can be transferred by UDP as demonstrated in [[Development-work: transmitting audio by udp|Development-work#transmitting-audio-by-udp]]
   * An `AudioFormat` that is required remains constant for all sounds to be played. This needs to reliably be transmitted at the start of the process.
-* First idea for sending the `AudioFormat` was to use Java Serialization and Base64 encoding, as used in [coursework 4](https://github.com/BBK-PiJ-2014-66/cw4). 
+* First idea for sending the `AudioFormat` was to use Java Serialization and Base64 encoding, as used in [coursework 4](https://github.com/BBK-PiJ-2014-66/cw4). Developed [AudioUtils audioFormat2String](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioUtils.java#L120) but approach unsuccessful as `AudioFormat` is not Serializable (see [commit message](https://github.com/BBK-PiJ-2014-66/UDP/commit/f1755ad28c48b9cb0c3bf58ce802d0792b048e53)). So strip code out.
+* Instead need to send each field that makes up the format, see [AudioFormat API](http://docs.oracle.com/javase/7/docs/api/javax/sound/sampled/AudioFormat.html)
