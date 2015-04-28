@@ -5,3 +5,10 @@
 
 ### First stage: signalling using TCP
 * First stage was to adapt `KKMultiServer` example (see [[Development work|Development work]]) to produce the basic Server that uses threads to support multiple connections and tells the first one it is the sender. [Code at this point](https://github.com/BBK-PiJ-2014-66/UDP/tree/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay)
+
+### 2nd stage: sender client loading audio files 
+* See [[Development work|Development work]] for preliminary work for loading audio.
+* Created a Class 
+[AudioRecord](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioRecord.java) 
+to handle audio "record"'s, that is short <1 sec chunks of audio in a file. 
+* For test audio use nine * 1 second of Bach, see [[Development work|Development work#test-audio-data]]
