@@ -9,7 +9,7 @@
   * [ServerClientHandling](https://github.com/BBK-PiJ-2014-66/UDP/blob/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay/ServerClientHandling.java)  _(at this point)_ to handle the client sending an id
   * [Client](https://github.com/BBK-PiJ-2014-66/UDP/blob/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay/Client.java) _(code at this point)_ just gets id.
 
-### 2nd stage: sender client loading audio files 
+### 2nd stage: Client_sender loading audio files 
 * See [[Development work|Development work]] for preliminary work for loading audio.
 * Created a Class 
 [AudioRecord](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioRecord.java) 
@@ -17,7 +17,7 @@ to handle audio "record"'s, that is short <1 sec chunks of audio in a file.
 * For test audio use nine * 1 second of Bach, see [[Development work#test-audio-data|Development work#test-audio-data]] for details.
 * Adapt [Client sender method](https://github.com/BBK-PiJ-2014-66/UDP/blob/c6e5521c397b40f10a2b12e440c74a098d2493f1/src/uk/fictitiousurl/audiorelay/Client.java#L105) _(code at this point)_ to load the Bach audio.
 
-### 3rd stage: send audio from Client to Server.
+### 3rd stage: send audio from Client_sender to Server.
 * There are two parts to the audio record:
   * A byte array that can be transferred by UDP as demonstrated in [[Development-work: transmitting audio by udp|Development-work#transmitting-audio-by-udp]]
   * An `AudioFormat` that is required remains constant for all sounds to be played. This needs to reliably be transmitted at the start of the process.
