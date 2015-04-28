@@ -7,7 +7,7 @@
 * First stage was to adapt `KKMultiServer` example (see [[Development work|Development work]]) to produce the basic Server that uses threads to support multiple connections and tells the first one it is the sender. [Code at this point](https://github.com/BBK-PiJ-2014-66/UDP/tree/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay) particularly:
   * [Server](https://github.com/BBK-PiJ-2014-66/UDP/blob/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay/Server.java) _(at this point)_ is the *Server main*. That listens for clients on TCP and then launches:
   * [ServerClientHandling](https://github.com/BBK-PiJ-2014-66/UDP/blob/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay/ServerClientHandling.java)  _(at this point)_ to handle the client sending an id
-  * [Client](https://github.com/BBK-PiJ-2014-66/UDP/blob/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay/Client.java) _(at this point)_ just gets id.
+  * [Client](https://github.com/BBK-PiJ-2014-66/UDP/blob/4fa71b696235278dc37945c7340e3583ef4c649e/src/uk/fictitiousurl/audiorelay/Client.java) _(code at this point)_ just gets id.
 
 ### 2nd stage: sender client loading audio files 
 * See [[Development work|Development work]] for preliminary work for loading audio.
@@ -15,4 +15,7 @@
 [AudioRecord](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioRecord.java) 
 to handle audio "record"'s, that is short <1 sec chunks of audio in a file. 
 * For test audio use nine * 1 second of Bach, see [[Development work#test-audio-data|Development work#test-audio-data]] for details.
-* Adapt client to send
+* Adapt [Client sender method](https://github.com/BBK-PiJ-2014-66/UDP/blob/c6e5521c397b40f10a2b12e440c74a098d2493f1/src/uk/fictitiousurl/audiorelay/Client.java#L105) _(code at this point)_ to load the Bach audio.
+
+### 3rd stage: send audio from Client to Server.
+ * There are two parts to the audio. An `AudioFormat` that remains constant 
