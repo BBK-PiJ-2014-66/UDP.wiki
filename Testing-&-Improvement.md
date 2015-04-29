@@ -42,5 +42,22 @@ The slight transmission delay and opening and closing of the audio line causes a
 
 
 ### Advanced testing: transmitting and receiving to other machines on an intranet 
-The server
-
+* The Client program has an optional argument to connect to a server other than `localhost`. So to connect to a Server running on host `192.168.0.10` it can be run:
+ 
+```
+$ java -cp bin uk/fictitiousurl/audiorelay/Client 192.168.0.10
+log: connected to host 192.168.0.10 port number 7777
+log: asking for ID
+log_id_8: got back valid ID = '8'
+log_id_8: asking for mode
+log_id_8: mode is RECEIVER
+log_id_8: audio format received as PCM_SIGNED 12000.0 Hz, 16 bit, stereo, 4 bytes/frame, little-endian
+log_id_8: UDP connection to /192.168.0.10 port number 7788
+log_id_8 received new audio chunk, sequence 8 transmission delay 1 millisecs . Now play chunk.
+log_id_8 received new audio chunk, sequence 9 transmission delay 1 millisecs . Now play chunk.
+log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . Now play chunk.
+```
+* To test whether how the Client Server worked the following 3 hosts were used on a home network:
+ * Windows 8 computer `win8` with `wired` ethernet connection to router, using a TP-Link mains powerline adapter.
+ * Ubuntu 12.04 Linux virtual machine `linA` (running on `win8` using VMWARE Workstation 11.0), connection to router is `bridged` sharing the `wired` ethernet with `win8`
+ * Ubuntu 12.04 Linux virtual machine `linB` (running on a windows 7 laptop using VMWARE workstation). Connection to the router was either through `wired` powerline adapter or via wireless connection.
