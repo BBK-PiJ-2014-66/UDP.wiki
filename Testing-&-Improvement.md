@@ -60,4 +60,10 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
 * To test whether how the Client Server worked the following 3 hosts were used on a home network:
  * Windows 8 computer `win8` with `wired` ethernet connection to router, using a TP-Link mains powerline adapter.
  * Ubuntu 12.04 Linux virtual machine `linA` (running on `win8` using VMWARE Workstation 11.0), connection to router is `bridged` sharing the `wired` ethernet with `win8`
- * Ubuntu 12.04 Linux virtual machine `linB` (running on a windows 7 laptop using VMWARE workstation). Connection to the router was either through `wired` powerline adapter or via wireless connection.
+ * Ubuntu 12.04 Linux virtual machine `linB` (running on a windows 7 laptop using VMWARE workstation). Connection to the router was either through `wired` powerline adapter or via wireless connection (using the windows 7 connection and NAT).
+
+*Results*
+* First ran the Server on linux machine `linA` and running the first/transmitting client on `linB` using a wired ether connection. 
+  * The transmission to the server was robust - the connection working for > 30 minutes.
+  * Running a receiving Client on `linA` (same host as Server) was robust connection remaining up for over 5 minutes with no problems in sequence of received chunks. Transmission delay 0 or 1 millisecs.
+  * Running a receiving
