@@ -11,4 +11,16 @@
 cd ~/msc/UDP
 java -cp bin uk/fictitiousurl/audiorelay/Server
 ```
- 
+
+  * in the 2nd terminal run the Sending Client by:
+```
+cd ~/msc/UDP
+java -cp bin uk/fictitiousurl/audiorelay/Client
+```
+
+  * in the 3rd terminal run and additional Client that will receive using the same commands:
+```
+cd ~/msc/UDP
+java -cp bin uk/fictitiousurl/audiorelay/Client
+```
+
