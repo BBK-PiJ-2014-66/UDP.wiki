@@ -33,7 +33,8 @@ a sequence number resulting log in [commit](https://github.com/BBK-PiJ-2014-66/U
 
 ### Diagnose transmission delay
 * The slightly choppy audio is therefore due to the "get audio chunk", "play audio chunk", "get audio chunk", "play audio chunk", ... cycle.
-* Can we diagnose how long the "get audio chunk" takes.
+* Diagnose how long the "get audio chunk" takes.
+* _Result_ for localhost receiving and transmitting clients the delay is 0 or 1 millseconds (see [commit message](https://github.com/BBK-PiJ-2014-66/UDP/commit/5c962672010b5951680844d073696cc03c6f0799)). So not significant.
 
 
 
