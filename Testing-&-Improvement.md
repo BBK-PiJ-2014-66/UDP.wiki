@@ -27,7 +27,7 @@ java -cp bin uk/fictitiousurl/audiorelay/Client
 ### Diagnose skipping problem
 * The first working version ([code](https://github.com/BBK-PiJ-2014-66/UDP/tree/b954c7f3296f1c7dc4fce91e37d311a3457c0d42/src/uk/fictitiousurl/audiorelay)) 9 seconds Bach audio plays 
 * There is some problem where a chunk is skipped (I think). Difficult to diagnose what happens by listening.
-* So instead write a hashCode() method in AudioRecord
+* So instead write a [hashCode() method in AudioRecord](https://github.com/BBK-PiJ-2014-66/UDP/commit/176dc09f80ca45d867fbe0cfcb8e5ad4c4d25b7a) 
 
 
 
