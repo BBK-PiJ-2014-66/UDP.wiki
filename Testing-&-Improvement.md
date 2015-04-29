@@ -66,4 +66,4 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
 * First ran the Server on linux machine `linA` and running the first/transmitting client on `linB` using a wired ether connection. 
   * The transmission to the server was robust - the connection working for > 30 minutes.
   * Running a receiving Client on `linA` (same host as Server) was robust connection remaining up for over 5 minutes with no problems in sequence of received chunks. Transmission delay 0 or 1 millisecs.
-  * Running a receiving
+  * Running a receiving Client on `linB` (same host as transmitter) worked for about 30 seconds before freezing. Transmission delay reported as 6 to 8 millisecs. About 50% of a missed chunk (sequence going 5,6,8).
