@@ -68,3 +68,7 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
   * Running a receiving Client on `linA` (same host as Server) was robust connection remaining up for over 5 minutes with no problems in sequence of received chunks. Transmission delay 0 or 1 millisecs.
   * Running a receiving Client on `linB` (same host as transmitter) worked for about 30 seconds before freezing. Transmission delay reported as 6 to 8 millisecs. About 50% time missed chunk in 1 ...9 (the sequence going 5,6,8).
   * Running a receiving Client on `win8` worked for over 5 minutes without freezing but loads of missing of missing chunks. Typically happens once per 1 ... 9. Transmission delay 1 to 3 millisecs.
+
+* run Server and transmitting client `on win8`
+   * receiving client on `win8` getting skipping problem about 2/3 of the time in 1 ...9.
+   * This is different from linux where skipping never (maybe very rarely) happens for local connection. **Windows is loosing UDP datagrams?**
