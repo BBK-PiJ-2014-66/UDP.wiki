@@ -63,7 +63,8 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
  * Ubuntu 12.04 Linux virtual machine `linB` (running on a windows 7 laptop using VMWARE workstation). Connection to the router was either through `wired` powerline adapter or via wireless connection (using the windows 7 connection and NAT).
 
 *Results*
-* First ran the Server on linux machine `linA` and running the first/transmitting client on `linB` using a wired ether connection. 
+* Ran the Server on linux machine `linA` and running the first/transmitting client on `linB` using a wired ether connection. 
   * The transmission to the server was robust - the connection working for > 30 minutes.
   * Running a receiving Client on `linA` (same host as Server) was robust connection remaining up for over 5 minutes with no problems in sequence of received chunks. Transmission delay 0 or 1 millisecs.
-  * Running a receiving Client on `linB` (same host as transmitter) worked for about 30 seconds before freezing. Transmission delay reported as 6 to 8 millisecs. About 50% of a missed chunk (sequence going 5,6,8).
+  * Running a receiving Client on `linB` (same host as transmitter) worked for about 30 seconds before freezing. Transmission delay reported as 6 to 8 millisecs. About time 50% of a missed chunk in 1 ...9 (sequence going 5,6,8).
+  * Running a receiving Client on `win8` worked for over 5 minutes but loads of missing of missing chunks.
