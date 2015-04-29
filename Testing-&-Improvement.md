@@ -41,5 +41,6 @@ a sequence number resulting log in [commit](https://github.com/BBK-PiJ-2014-66/U
 The slight transmission delay and opening and closing of the audio line causes a little click. It would be better to keep the line open and have a separate thread that just plays the audio from a buffer that holds the next audio chunk to play. The buffer could be extended to hold a seconds audio so that transmission delays and slight interruptions do not matter.
 
 
-### More advanced testing: transmitting and receiving over wired intranet.
+### Advanced testing: transmitting and receiving to other machines on an intranet 
+The server
 
