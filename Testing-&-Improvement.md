@@ -81,3 +81,6 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
 *Conclusions*
 * Receiving client on remote linux is likely missing UDP packets that are never retransmitted, this causes the freezing. Solution might be to [set timeout for socket receive](http://stackoverflow.com/questions/10055913/set-timeout-for-socket-receive)
 * There is a skipping problem on windows. Q: Is the playback taking a lot longer than the chunk duration?
+* try to diagnose/fix [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287) found that windows playback is taking longer than linux - cause of the skipping. Remote linux client has a problem receiving retransmitted packets.
+
+**Unfortunately run out of time so have to leave project alone**
