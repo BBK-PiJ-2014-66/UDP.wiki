@@ -5,8 +5,8 @@
 
 ### Testing procedure
 
-* Start by using a single host. The project is located in directory `~/msc/UDP`. Open 3 terminal windows:
-  * in the first terminal run the Server by:
+Start by using a single host. The project is located in directory `~/msc/UDP`. Open 3 terminal windows:
+* in the first terminal run the Server by:
 ```
 cd ~/msc/UDP
 java -cp bin uk/fictitiousurl/audiorelay/Server
@@ -18,9 +18,16 @@ cd ~/msc/UDP
 java -cp bin uk/fictitiousurl/audiorelay/Client
 ```
 
-  * in the 3rd terminal run and additional Client that will receive using the same commands:
+* in the 3rd terminal run and additional Client that will receive using the same commands:
 ```
 cd ~/msc/UDP
 java -cp bin uk/fictitiousurl/audiorelay/Client
 ```
+
+### Diagnose skipping problem
+* The first working version ([code](https://github.com/BBK-PiJ-2014-66/UDP/tree/b954c7f3296f1c7dc4fce91e37d311a3457c0d42/src/uk/fictitiousurl/audiorelay)) 9 seconds Bach audio plays 
+* There is some problem where a chunk is skipped (I think). Difficult to diagnose what happens by listening.
+* So instead write a hashCode() method in AudioRecord
+
+
 
