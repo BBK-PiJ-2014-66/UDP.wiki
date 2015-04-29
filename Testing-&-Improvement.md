@@ -35,6 +35,11 @@ a sequence number resulting log in [commit](https://github.com/BBK-PiJ-2014-66/U
 * The slightly choppy audio is therefore due to the "get audio chunk", "play audio chunk", "get audio chunk", "play audio chunk", ... cycle.
 * Diagnose how long the "get audio chunk" takes.
 * _Result_ for localhost receiving and transmitting clients the delay is 0 or 1 millseconds (see [commit message](https://github.com/BBK-PiJ-2014-66/UDP/commit/5c962672010b5951680844d073696cc03c6f0799)). So not significant.
+* _Conclusion_ Listening again to the original what I thought was choppy audio was the cello repeating double stops. 
+
+### How to improve audio: buffering
+The slight transmission delay and opening and closing of the audio line causes a little click. It would be better to keep the line open and have a separate thread that just plays the audio from a buffer that holds the next audio chunk to play. The buffer could be extended to hold a seconds audio so that transmission delays and slight interruptions do not matter.
 
 
+### More advanced testing: transmitting and receiving over wired intranet.
 
