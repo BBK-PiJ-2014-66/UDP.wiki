@@ -79,7 +79,7 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
   * receiving client on `linB` (wireless) stays up for around 30 seconds before freezing. Skips about 50% of the time. transmission delay 18 to 140 milliseconds. 
  
 ### Dealing with `linB` freezing
-* In the previous test the receiving client on remote linux host `linB`  would freeze after 30 seconds and not get back a UDP packet from the server.
+* In the test described in the [previous section](#advanced-testing-transmitting-and-receiving-to-other-machines-on-an-intranet) the receiving client on remote linux host `linB`  would consistently freeze after 30 seconds and not get back a UDP packet from the server.
 * _first idea_ The freezing is caused by the connection to linux missing UDP packets that are never retransmitted? A solution for this might be to [set timeout for socket receive](http://stackoverflow.com/questions/10055913/set-timeout-for-socket-receive)
 
 
