@@ -77,15 +77,17 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
   * receiving client on `win8` robust but skipping about 1/3 of the time. transmission delay 0,1 millisecs 1 to 6 millisecs.
   * receiving client on `linB` (wired) stays up for around 30 seconds before freezing. Skips about 50% of the time. transmission delay 5 to 15 milliseconds. 
   * receiving client on `linB` (wireless) stays up for around 30 seconds before freezing. Skips about 50% of the time. transmission delay 18 to 140 milliseconds. 
+
+----------------
  
 ### Dealing with `linB` freezing
 * In the test described in the [previous section](#advanced-testing-transmitting-and-receiving-to-other-machines-on-an-intranet) the receiving client on remote linux host `linB`  would consistently freeze after 30 seconds and not get back a UDP packet from the server.
-* _first idea_ The freezing is caused by the connection to linux missing UDP packets that are never retransmitted? A solution for this might be to [set timeout for socket receive](http://stackoverflow.com/questions/10055913/set-timeout-for-socket-receive)
+* _first idea_ The freezing is caused by the connection to linux missing UDP packets that are never retransmitted? A solution for this might be to [set timeout for socket receive](http://stackoverflow.com/questions/10055913/set-timeout-for-socket-receive). Adapted code to set a timeout to receive the packet and if there is a timeout to send a new request to the server to send a new one [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287). The timeout works and a new request is sent to the server that sends a new UDP packet **but the packet never arrives**.
 
 
 ----------------
 
 * There is a skipping problem on windows. Q: Is the playback taking a lot longer than the chunk duration?
-* try to diagnose/fix [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287) found that windows playback is taking longer than linux - cause of the skipping. Remote linux client has a problem receiving retransmitted packets.
+* try to diagnose/fix [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287) found that windows playback is taking longer than linux - cause of the skipping. 
 
 **Unfortunately run out of time so have to leave project alone**
