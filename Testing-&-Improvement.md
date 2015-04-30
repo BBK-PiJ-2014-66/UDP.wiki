@@ -1,6 +1,12 @@
 # Coursework assignment 5 - TCP and UDP 
 
 ## Testing & Improvement
+
+### Strategy
+Because the assignment involved producing applications to play back audio and send / receive signalling and
+audio data using TCP/UDP between separate applications it was decided to avoid using unit tests. On reflection some unit testing may have been useful but it was decided to concentrate on practical testing.
+
+
 * See [uk.fictitiousurl.audiorelay](https://github.com/BBK-PiJ-2014-66/UDP/tree/master/src/uk/fictitiousurl/audiorelay) package for the code.
 
 ### Testing procedure
