@@ -90,7 +90,9 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
 
 ----------------
 
-* There is a skipping problem on windows. Q: Is the playback taking a lot longer than the chunk duration?
-* try to diagnose/fix [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287) found that windows playback is taking longer than linux - cause of the skipping. 
+### Skipping problem
+* In the tests described in the [aboe](#advanced-testing-transmitting-and-receiving-to-other-machines-on-an-intranet) a problem was with localhost playback on windows that did not occur on linux. This was that the audio skipped - missing playing a one second audio chunk.
+*  Q: Is the playback on windows taking a lot longer than the chunk duration?
+* To look into this introduce timing diagnostics [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287) to examine how long it takes to play a "chunk" in a windows compared to lin
 
 **Unfortunately run out of time so have to leave project alone**
