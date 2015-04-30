@@ -91,8 +91,9 @@ log_id_8 received new audio chunk, sequence 1 transmission delay 1 millisecs . N
 ----------------
 
 ### Skipping problem
-* In the tests described in the [aboe](#advanced-testing-transmitting-and-receiving-to-other-machines-on-an-intranet) a problem was with localhost playback on windows that did not occur on linux. This was that the audio skipped - missing playing a one second audio chunk.
+* In the tests described in the [above](#advanced-testing-transmitting-and-receiving-to-other-machines-on-an-intranet) a problem was with localhost playback on windows that did not occur on linux. This was that the audio skipped - missing playing a one second audio chunk.
 *  Q: Is the playback on windows taking a lot longer than the chunk duration?
-* To look into this introduce timing diagnostics [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287) to examine how long it takes to play a "chunk" in a windows compared to lin
-
-**Unfortunately run out of time so have to leave project alone**
+* To look into this introduce timing diagnostics [see commit](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287) to examine how long it takes to play a "chunk" in a windows compared to linux.
+* Result: linux is taking between 963 and 1013 millisecs to play a 1 sec chunk
+but windows is taking between 1063 and 1178 millisecs (see [logs](https://github.com/BBK-PiJ-2014-66/UDP/commit/c791b1d9ce59da8a97d1bfcdb3b893030426d287)). So as the audio clip available in the server alters every second this explains why there is a skip every 10 to 20 seconds as observed.
+* **Unfortunately run out of time so have to leave project alone** but the next thing I would try would be to alter the playback to keep the `audioLine` open while playings, rather than [opening and closing it for each clip as done at present](https://github.com/BBK-PiJ-2014-66/UDP/blob/master/src/uk/fictitiousurl/audiorelay/AudioUtils.java#L102)
