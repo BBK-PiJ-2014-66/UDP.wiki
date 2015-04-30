@@ -7,6 +7,7 @@
 * Then implementing a buffering system so that audio can be played back while more is received. This might well involve the receiving client launch a thread to play back audio stored in a local buffer (a queue).
 * I would consider dropping UDP transmission of audio and send everything using TCP.
 * It would also be great to deal with proper audio tracks (for instance files) reading these and working out a way to "chunk" the audio to transmit.
+* How about getting audio from the microphone instead?
 * This comes on to audio compression techniques. Currently audio is being sent uncompressed but it would make sense to look into java support for compression methods.
 * In the end it would be fun to test a system over the internet.
 
